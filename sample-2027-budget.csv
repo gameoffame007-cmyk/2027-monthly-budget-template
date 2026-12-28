@@ -1,0 +1,14 @@
+Group,Category,Plan,Actual,Difference
+Income,Pay,3000,3000,0
+Income,Side work,200,150,-50
+Needs,Rent,1100,1100,0
+Needs,Utilities,160,172,-12
+Needs,Groceries,380,405,-25
+Needs,Transport,140,128,12
+Needs,Insurance,120,120,0
+Needs,Debt minimum,100,100,0
+Wants,Eating out,150,184,-34
+Wants,Fun,100,76,24
+Wants,Clothes,60,0,60
+Savings,Emergency fund,300,300,0
+Savings,Retirement,200,200,0
